@@ -1,4 +1,4 @@
-public class ternario {
+public class Ternario {
 	public static void main (String[] args) {
 		double preco = 34.5;
 		double desconto;
